@@ -1,0 +1,13 @@
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\bin\Debug\2312565_NguyenVanAn_Lab3.exe.config
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\bin\Debug\2312565_NguyenVanAn_Lab3.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\bin\Debug\2312565_NguyenVanAn_Lab3.pdb
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\bin\Debug\Newtonsoft.Json.dll
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\bin\Debug\Newtonsoft.Json.xml
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\Lab3.2_ĐJson.csproj.AssemblyReference.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\_2312565_NguyenVanAn_Lab3.Form1.resources
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\_2312565_NguyenVanAn_Lab3.Properties.Resources.resources
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\Lab3.2_ĐJson.csproj.GenerateResource.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\Lab3.2_ĐJson.csproj.CoreCompileInputs.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\Lab3.2_ĐJson.csproj.CopyComplete
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\2312565_NguyenVanAn_Lab3.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\2312565_NguyenVanAn_Lab3\obj\Debug\2312565_NguyenVanAn_Lab3.pdb

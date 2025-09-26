@@ -1,0 +1,7 @@
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\bin\Debug\Lab3.3_ĐọcXML.exe.config
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\bin\Debug\Lab3.3_ĐọcXML.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\bin\Debug\Lab3.3_ĐọcXML.pdb
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\obj\Debug\Lab3.3_ĐọcXML.csproj.AssemblyReference.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\obj\Debug\Lab3.3_ĐọcXML.csproj.CoreCompileInputs.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\obj\Debug\Lab3.3_ĐọcXML.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_ĐọcXML\obj\Debug\Lab3.3_ĐọcXML.pdb

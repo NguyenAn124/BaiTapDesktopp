@@ -1,0 +1,11 @@
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.csproj.AssemblyReference.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.FormNTTSinhVien.resources
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.Properties.Resources.resources
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.csproj.GenerateResource.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.csproj.CoreCompileInputs.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\bin\Debug\BaiTap.exe.config
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\bin\Debug\BaiTap.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\bin\Debug\BaiTap.pdb
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.pdb
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\BaiTap\obj\Debug\BaiTap.FormTimKiem.resources

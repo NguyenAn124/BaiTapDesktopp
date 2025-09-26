@@ -1,0 +1,7 @@
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\bin\Debug\Lab3.3_GhiXML.exe.config
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\bin\Debug\Lab3.3_GhiXML.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\bin\Debug\Lab3.3_GhiXML.pdb
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\obj\Debug\Lab3.3_GhiXML.csproj.AssemblyReference.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\obj\Debug\Lab3.3_GhiXML.csproj.CoreCompileInputs.cache
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\obj\Debug\Lab3.3_GhiXML.exe
+D:\Bài Tập\Desktop\2312565_NguyenVanAn_Lab3\Lab3.3_GhiXML\obj\Debug\Lab3.3_GhiXML.pdb
